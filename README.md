@@ -1,6 +1,6 @@
 # CLIPNET paper
 
- Scripts and notebooks to reproduce figures in the CLIPNET paper (preprint [here](https://www.biorxiv.org/content/10.1101/2024.03.13.583868)). Code for generating new predictions and feature interpretions with CLIPNET is available in a [separate repo](https://github.com/Danko-Lab/clipnet/).
+Scripts and notebooks to reproduce figures in the CLIPNET paper in *Nature Genetics* ([10.1038/s41588-026-02865-8](https://doi.org/10.1038/s41588-026-02865-8)). Code for generating new predictions and feature interpretations with CLIPNET is available in the [clipnet repo](https://github.com/Danko-Lab/clipnet/) (TensorFlow) and [PersonalBPNet](https://github.com/adamyhe/PersonalBPNet/) (PyTorch port and reimplementation).
 
 ## Install dependencies
 
@@ -20,3 +20,20 @@ Jupyter notebooks to reproduce figures used in the paper are organized by analys
 ## Downloads
 
 Training data and data to reproduce figures are available at [10.5281/zenodo.10597358](https://zenodo.org/doi/10.5281/zenodo.10597358). To preserve directory structure, we packaged the data into tar files, divided roughly by figure/analysis. For a description of these files, see the `DOWNLOADS_README.md` file.
+
+## Citing
+
+If you use this repository or CLIPNET, please cite (see [CITATION.cff](CITATION.cff)):
+
+- He, A. Y. & Danko, C. G. (2026). [Dissection of core promoter syntax through single-nucleotide-resolution modeling of transcription initiation](https://doi.org/10.1038/s41588-026-02865-8). *Nature Genetics*.
+
+```bibtex
+@article{he2026clipnet,
+  title = {Dissection of core promoter syntax through single-nucleotide-resolution modeling of transcription initiation},
+  author = {He, Adam Y. and Danko, Charles G.},
+  journal = {Nature Genetics},
+  year = {2026},
+  doi = {10.1038/s41588-026-02865-8},
+  url = {https://doi.org/10.1038/s41588-026-02865-8}
+}
+```
