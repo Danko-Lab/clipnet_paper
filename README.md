@@ -1,5 +1,6 @@
 # CLIPNET paper
 
+[![Nature Genetics](https://img.shields.io/badge/Nature%20Genetics-10.1038%2Fs41588--026--02865--8-blue)](https://doi.org/10.1038/s41588-026-02865-8)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10597357.svg)](https://doi.org/10.5281/zenodo.10597357)
 
 Scripts and notebooks to reproduce figures in the CLIPNET paper in *Nature Genetics* ([10.1038/s41588-026-02865-8](https://doi.org/10.1038/s41588-026-02865-8)). Code for generating new predictions and feature interpretations with CLIPNET is available in the [clipnet repo](https://github.com/Danko-Lab/clipnet/) (TensorFlow) and [PersonalBPNet](https://github.com/adamyhe/PersonalBPNet/) (PyTorch port and reimplementation).
